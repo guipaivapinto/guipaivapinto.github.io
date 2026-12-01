@@ -216,7 +216,37 @@
     "objective_id": "18-O5",
     "reading_page": 22,
     "lecture_first": 62,
-    "lecture_last": 63,
+    "lecture_last": 64,
+    "stages": 3
+  },
+  {
+    "slide": 23,
+    "id": "18-purchasing-power-parity",
+    "title": "Purchasing Power Parity",
+    "objective_id": "18-O5",
+    "reading_page": 23,
+    "lecture_first": 65,
+    "lecture_last": 66,
     "stages": 2
+  },
+  {
+    "slide": 24,
+    "id": "18-big-mac-index",
+    "title": "The Big Mac Index",
+    "objective_id": "18-O5",
+    "reading_page": 24,
+    "lecture_first": 67,
+    "lecture_last": 69,
+    "stages": 3
+  },
+  {
+    "slide": 25,
+    "id": "18-big-mac-history",
+    "title": "The Big Mac Index, 2000–2026",
+    "objective_id": "18-O5",
+    "reading_page": 25,
+    "lecture_first": 70,
+    "lecture_last": 70,
+    "stages": 1
   }
 ]
