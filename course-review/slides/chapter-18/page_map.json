@@ -278,5 +278,25 @@
     "lecture_first": 76,
     "lecture_last": 80,
     "stages": 5
+  },
+  {
+    "slide": 29,
+    "id": "18-fixed-rate-dilemma",
+    "title": "Fixed Exchange Rates: Pros and Cons",
+    "objective_id": "18-O6",
+    "reading_page": 29,
+    "lecture_first": 81,
+    "lecture_last": 82,
+    "stages": 2
+  },
+  {
+    "slide": 30,
+    "id": "18-exchange-macroeconomic-policy",
+    "title": "Exchange Rates and Macroeconomic Policy",
+    "objective_id": "18-O6",
+    "reading_page": 30,
+    "lecture_first": 83,
+    "lecture_last": 89,
+    "stages": 7
   }
 ]
