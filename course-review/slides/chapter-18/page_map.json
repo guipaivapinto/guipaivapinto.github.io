@@ -161,99 +161,99 @@
   },
   {
     "slide": 17,
-    "id": "18-dollar-equilibrium",
-    "title": "The Equilibrium Exchange Rate",
+    "id": "18-exchange-rates-activity",
+    "title": "Activity: Exchange Rates",
     "objective_id": "18-O4",
     "reading_page": 17,
     "lecture_first": 45,
-    "lecture_last": 48,
-    "stages": 4
-  },
-  {
-    "slide": 18,
-    "id": "18-dollar-market-shifts",
-    "title": "Changes in the Dollar Market",
-    "objective_id": "18-O4",
-    "reading_page": 18,
-    "lecture_first": 49,
-    "lecture_last": 53,
-    "stages": 5
-  },
-  {
-    "slide": 19,
-    "id": "18-dollar-demand-determinants",
-    "title": "Determinants of Dollar Demand",
-    "objective_id": "18-O4",
-    "reading_page": 19,
-    "lecture_first": 54,
-    "lecture_last": 57,
-    "stages": 4
-  },
-  {
-    "slide": 20,
-    "id": "18-section-inflation",
-    "title": "18.3 Inflation and Exchange Rates",
-    "objective_id": "18-O5",
-    "reading_page": 20,
-    "lecture_first": 58,
-    "lecture_last": 58,
+    "lecture_last": 45,
     "stages": 1
   },
   {
+    "slide": 18,
+    "id": "18-dollar-equilibrium",
+    "title": "The Equilibrium Exchange Rate",
+    "objective_id": "18-O4",
+    "reading_page": 18,
+    "lecture_first": 46,
+    "lecture_last": 49,
+    "stages": 4
+  },
+  {
+    "slide": 19,
+    "id": "18-dollar-market-shifts",
+    "title": "Changes in the Dollar Market",
+    "objective_id": "18-O4",
+    "reading_page": 19,
+    "lecture_first": 50,
+    "lecture_last": 54,
+    "stages": 5
+  },
+  {
+    "slide": 20,
+    "id": "18-dollar-demand-determinants",
+    "title": "Determinants of Dollar Demand",
+    "objective_id": "18-O4",
+    "reading_page": 20,
+    "lecture_first": 55,
+    "lecture_last": 58,
+    "stages": 4
+  },
+  {
     "slide": 21,
-    "id": "18-nominal-real-rates",
-    "title": "Nominal and Real Exchange Rates",
+    "id": "18-section-inflation",
+    "title": "18.3 Inflation and Exchange Rates",
     "objective_id": "18-O5",
     "reading_page": 21,
     "lecture_first": 59,
-    "lecture_last": 61,
-    "stages": 3
+    "lecture_last": 59,
+    "stages": 1
   },
   {
     "slide": 22,
-    "id": "18-inflation-exchange-rates",
-    "title": "Inflation and Exchange Rates",
+    "id": "18-nominal-real-rates",
+    "title": "Nominal and Real Exchange Rates",
     "objective_id": "18-O5",
     "reading_page": 22,
-    "lecture_first": 62,
-    "lecture_last": 64,
+    "lecture_first": 60,
+    "lecture_last": 62,
     "stages": 3
   },
   {
     "slide": 23,
-    "id": "18-purchasing-power-parity",
-    "title": "Purchasing Power Parity",
+    "id": "18-inflation-exchange-rates",
+    "title": "Inflation and Exchange Rates",
     "objective_id": "18-O5",
     "reading_page": 23,
-    "lecture_first": 65,
-    "lecture_last": 66,
-    "stages": 2
-  },
-  {
-    "slide": 24,
-    "id": "18-big-mac-index",
-    "title": "The Big Mac Index",
-    "objective_id": "18-O5",
-    "reading_page": 24,
-    "lecture_first": 67,
-    "lecture_last": 69,
+    "lecture_first": 63,
+    "lecture_last": 65,
     "stages": 3
   },
   {
+    "slide": 24,
+    "id": "18-purchasing-power-parity",
+    "title": "Purchasing Power Parity",
+    "objective_id": "18-O5",
+    "reading_page": 24,
+    "lecture_first": 66,
+    "lecture_last": 67,
+    "stages": 2
+  },
+  {
     "slide": 25,
-    "id": "18-big-mac-history",
-    "title": "The Big Mac Index, 2000–2026",
+    "id": "18-big-mac-index",
+    "title": "The Big Mac Index",
     "objective_id": "18-O5",
     "reading_page": 25,
-    "lecture_first": 70,
+    "lecture_first": 68,
     "lecture_last": 70,
-    "stages": 1
+    "stages": 3
   },
   {
     "slide": 26,
-    "id": "18-section-exchange-policy",
-    "title": "18.4 Exchange Rate Policy",
-    "objective_id": "18-O6",
+    "id": "18-big-mac-history",
+    "title": "The Big Mac Index, 2000–2026",
+    "objective_id": "18-O5",
     "reading_page": 26,
     "lecture_first": 71,
     "lecture_last": 71,
@@ -261,42 +261,52 @@
   },
   {
     "slide": 27,
-    "id": "18-exchange-rate-policy",
-    "title": "Exchange Rate Policy",
+    "id": "18-section-exchange-policy",
+    "title": "18.4 Exchange Rate Policy",
     "objective_id": "18-O6",
     "reading_page": 27,
     "lecture_first": 72,
-    "lecture_last": 75,
-    "stages": 4
+    "lecture_last": 72,
+    "stages": 1
   },
   {
     "slide": 28,
-    "id": "18-oxland-fixed-rate",
-    "title": "Fixed Exchange Rates",
+    "id": "18-exchange-rate-policy",
+    "title": "Exchange Rate Policy",
     "objective_id": "18-O6",
     "reading_page": 28,
-    "lecture_first": 76,
-    "lecture_last": 80,
-    "stages": 5
+    "lecture_first": 73,
+    "lecture_last": 76,
+    "stages": 4
   },
   {
     "slide": 29,
-    "id": "18-fixed-rate-dilemma",
-    "title": "Fixed Exchange Rates: Pros and Cons",
+    "id": "18-oxland-fixed-rate",
+    "title": "Fixed Exchange Rates",
     "objective_id": "18-O6",
     "reading_page": 29,
-    "lecture_first": 81,
-    "lecture_last": 82,
-    "stages": 2
+    "lecture_first": 77,
+    "lecture_last": 81,
+    "stages": 5
   },
   {
     "slide": 30,
+    "id": "18-fixed-rate-dilemma",
+    "title": "Fixed Exchange Rates: Pros and Cons",
+    "objective_id": "18-O6",
+    "reading_page": 30,
+    "lecture_first": 82,
+    "lecture_last": 83,
+    "stages": 2
+  },
+  {
+    "slide": 31,
     "id": "18-exchange-macroeconomic-policy",
     "title": "Exchange Rates and Macroeconomic Policy",
     "objective_id": "18-O6",
-    "reading_page": 30,
-    "lecture_first": 83,
-    "lecture_last": 89,
+    "reading_page": 31,
+    "lecture_first": 84,
+    "lecture_last": 90,
     "stages": 7
   }
 ]
