@@ -1,0 +1,137 @@
+[
+  {
+    "slide": 1,
+    "id": "labor-cover",
+    "title": "Labor Markets",
+    "stages": 1,
+    "reading_page": 1,
+    "lecture_first": 1,
+    "lecture_last": 1
+  },
+  {
+    "slide": 2,
+    "id": "labor-roadmap",
+    "title": "Roadmap",
+    "stages": 1,
+    "reading_page": 2,
+    "lecture_first": 2,
+    "lecture_last": 2
+  },
+  {
+    "slide": 3,
+    "id": "labor-wages-objective",
+    "title": "Wage Determination",
+    "stages": 1,
+    "reading_page": 3,
+    "lecture_first": 3,
+    "lecture_last": 3
+  },
+  {
+    "slide": 4,
+    "id": "labor-wage-determinants",
+    "title": "Wage Determinants",
+    "stages": 5,
+    "reading_page": 4,
+    "lecture_first": 4,
+    "lecture_last": 8
+  },
+  {
+    "slide": 5,
+    "id": "labor-country-wages",
+    "title": "Wages Across Countries",
+    "stages": 3,
+    "reading_page": 5,
+    "lecture_first": 9,
+    "lecture_last": 11
+  },
+  {
+    "slide": 6,
+    "id": "labor-minimum-objective",
+    "title": "Minimum Wages",
+    "stages": 1,
+    "reading_page": 6,
+    "lecture_first": 12,
+    "lecture_last": 12
+  },
+  {
+    "slide": 7,
+    "id": "labor-minimum-model",
+    "title": "Minimum Wages and Employment",
+    "stages": 4,
+    "reading_page": 7,
+    "lecture_first": 13,
+    "lecture_last": 16
+  },
+  {
+    "slide": 8,
+    "id": "labor-minimum-evidence",
+    "title": "Minimum-Wage Evidence",
+    "stages": 3,
+    "reading_page": 8,
+    "lecture_first": 17,
+    "lecture_last": 19
+  },
+  {
+    "slide": 9,
+    "id": "labor-innovation-objective",
+    "title": "Innovation and Labor",
+    "stages": 1,
+    "reading_page": 9,
+    "lecture_first": 20,
+    "lecture_last": 20
+  },
+  {
+    "slide": 10,
+    "id": "labor-innovation-demand",
+    "title": "Innovation and Labor Demand",
+    "stages": 4,
+    "reading_page": 10,
+    "lecture_first": 21,
+    "lecture_last": 24
+  },
+  {
+    "slide": 11,
+    "id": "labor-ai-evidence",
+    "title": "AI in the Workplace",
+    "stages": 4,
+    "reading_page": 11,
+    "lecture_first": 25,
+    "lecture_last": 28
+  },
+  {
+    "slide": 12,
+    "id": "labor-inequality-objective",
+    "title": "Inequality and Distribution",
+    "stages": 1,
+    "reading_page": 12,
+    "lecture_first": 29,
+    "lecture_last": 29
+  },
+  {
+    "slide": 13,
+    "id": "labor-lorenz",
+    "title": "The Lorenz Curve and Gini Coefficient",
+    "stages": 3,
+    "reading_page": 13,
+    "lecture_first": 30,
+    "lecture_last": 32
+  },
+  {
+    "slide": 14,
+    "id": "labor-indexes",
+    "title": "Inequality Indexes",
+    "stages": 4,
+    "reading_page": 14,
+    "lecture_first": 33,
+    "lecture_last": 36
+  },
+  {
+    "slide": 15,
+    "id": "labor-activity",
+    "title": "Income Distribution Activity",
+    "stages": 3,
+    "reading_page": 15,
+    "lecture_first": 37,
+    "lecture_last": 39
+  }
+]
